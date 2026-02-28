@@ -1,0 +1,11 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #16235d;   /* very dark navy */
+  color: #e5e7eb;              /* soft white */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}

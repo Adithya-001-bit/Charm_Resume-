@@ -1,0 +1,16 @@
+header {
+  text-align: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #020617, #020617);
+  border-bottom: 1px solid #1e293b;
+}
+
+header h1 {
+  font-size: 28px;
+  color: #f8fafc;
+}
+
+header p {
+  margin-top: 6px;
+  color: #94a3b8;
+}

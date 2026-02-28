@@ -1,0 +1,28 @@
+# Environment variables - DON'T COMMIT!
+.env
+.env.local
+.env.*.local
+
+# Python
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Frontend
+client/node_modules/
+client/build/
+client/.env
+client/.env.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
